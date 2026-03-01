@@ -1,0 +1,7 @@
+{
+  "name": "CampusFlow AI: Traffic & Footfall Intelligence",
+  "description": "AI-powered smart campus mobility platform for real-time pedestrian monitoring, congestion prediction, and safety optimization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
