@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# CampusFlow AI - Traffic & Footfall Intelligence
 
-# Run and deploy your AI Studio app
+AI-powered platform for analyzing traffic and footfall patterns and generating actionable insights.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
 
-View your app in AI Studio: https://ai.studio/apps/7c0f8e33-dc77-4b4a-b0f2-58afb00189ca
+- Traffic analysis
+- Footfall monitoring
+- AI-powered insights
+- Data visualization
+- Real-time / analytical dashboard
 
-## Run Locally
+## 🛠️ Tech Stack
 
-**Prerequisites:**  Node.js
+- TypeScript
+- Vite
+- HTML
+- CSS
+- JavaScript
+- AI / Data Analysis
 
+## 📂 Project Structure
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+src/
+├── components/
+├── services/
+├── assets/
+└── ...
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/Aniket649/CampusFlow-AI-Traffic-Footfall-Intelligence.git
+cd CampusFlow-AI-Traffic-Footfall-Intelligence
+npm install
+npm run dev
